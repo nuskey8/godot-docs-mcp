@@ -1,6 +1,6 @@
 {
   "name": "@nuskey8/godot-docs-mcp",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "license": "MIT",
   "description": "MCP server for searching Godot documentation",
   "exports": "./src/index.ts",
@@ -8,7 +8,7 @@
     "start": "deno run -A src/index.ts",
     "dev": "deno run -A --watch src/index.ts",
     "npmbuild": "deno run -A npm_build.ts",
-    "publish": "deno publish && deno run -A npm_build.ts && cd npm && npm publish"
+    "publish": "deno publish && deno run -A npm_build.ts && cd npm && npm publish --access public"
   },
   "imports": {
     "@b-fuze/deno-dom": "jsr:@b-fuze/deno-dom@^0.1.56",
