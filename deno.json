@@ -1,0 +1,30 @@
+{
+  "name": "@nuskey8/godot-docs-mcp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "MCP server for searching Godot documentation",
+  "exports": "./src/index.ts",
+  "tasks": {
+    "start": "deno run -A src/index.ts",
+    "dev": "deno run -A --watch src/index.ts",
+    "npmbuild": "deno run -A npm_build.ts",
+    "publish": "deno publish && deno run -A npm_build.ts && cd npm && npm publish"
+  },
+  "imports": {
+    "@b-fuze/deno-dom": "jsr:@b-fuze/deno-dom@^0.1.56",
+    "@deno/dnt": "jsr:@deno/dnt@^0.42.3",
+    "@modelcontextprotocol/sdk": "npm:@modelcontextprotocol/sdk@latest",
+    "@std/html": "jsr:@std/html@^1.0.3",
+    "@std/http": "jsr:@std/http@^1.0.8",
+    "axios": "npm:axios@^1.12.2",
+    "html-to-md": "npm:html-to-md@^0.8.8",
+    "jsdom": "npm:jsdom@^27.0.0",
+    "readability": "npm:@mozilla/readability@0.4.4"
+  },
+  "compilerOptions": {
+    "strict": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true
+  }
+}

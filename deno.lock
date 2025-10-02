@@ -1,0 +1,1228 @@
+{
+  "version": "5",
+  "specifiers": {
+    "jsr:@b-fuze/deno-dom@~0.1.56": "0.1.56",
+    "jsr:@david/code-block-writer@^13.0.3": "13.0.3",
+    "jsr:@deno/dnt@~0.42.3": "0.42.3",
+    "jsr:@denosaurs/plug@1.1.0": "1.1.0",
+    "jsr:@std/cli@^1.0.21": "1.0.22",
+    "jsr:@std/encoding@1": "1.0.10",
+    "jsr:@std/encoding@^1.0.10": "1.0.10",
+    "jsr:@std/fmt@1": "1.0.8",
+    "jsr:@std/fmt@^1.0.8": "1.0.8",
+    "jsr:@std/fs@1": "1.0.19",
+    "jsr:@std/fs@^1.0.19": "1.0.19",
+    "jsr:@std/html@^1.0.3": "1.0.4",
+    "jsr:@std/html@^1.0.4": "1.0.4",
+    "jsr:@std/http@^1.0.8": "1.0.20",
+    "jsr:@std/internal@^1.0.10": "1.0.10",
+    "jsr:@std/internal@^1.0.9": "1.0.10",
+    "jsr:@std/media-types@^1.1.0": "1.1.0",
+    "jsr:@std/net@^1.0.4": "1.0.6",
+    "jsr:@std/path@1": "1.1.2",
+    "jsr:@std/path@^1.1.1": "1.1.2",
+    "jsr:@std/streams@^1.0.10": "1.0.12",
+    "jsr:@ts-morph/bootstrap@0.27": "0.27.0",
+    "jsr:@ts-morph/common@0.27": "0.27.0",
+    "npm:@modelcontextprotocol/sdk@latest": "1.18.2_express@5.1.0_zod@3.25.76",
+    "npm:@mozilla/readability@0.4.4": "0.4.4",
+    "npm:@types/jsdom@27": "27.0.0",
+    "npm:axios@^1.12.2": "1.12.2",
+    "npm:html-to-md@~0.8.8": "0.8.8",
+    "npm:jsdom@27": "27.0.0"
+  },
+  "jsr": {
+    "@b-fuze/deno-dom@0.1.56": {
+      "integrity": "8030e2dc1d8750f1682b53462ab893d9c3470f2287feecbe22f44a88c54ab148",
+      "dependencies": [
+        "jsr:@denosaurs/plug"
+      ]
+    },
+    "@david/code-block-writer@13.0.3": {
+      "integrity": "f98c77d320f5957899a61bfb7a9bead7c6d83ad1515daee92dbacc861e13bb7f"
+    },
+    "@deno/dnt@0.42.3": {
+      "integrity": "62a917a0492f3c8af002dce90605bb0d41f7d29debc06aca40dba72ab65d8ae3",
+      "dependencies": [
+        "jsr:@david/code-block-writer",
+        "jsr:@std/fmt@1",
+        "jsr:@std/fs@1",
+        "jsr:@std/path@1",
+        "jsr:@ts-morph/bootstrap"
+      ]
+    },
+    "@denosaurs/plug@1.1.0": {
+      "integrity": "eb2f0b7546c7bca2000d8b0282c54d50d91cf6d75cb26a80df25a6de8c4bc044",
+      "dependencies": [
+        "jsr:@std/encoding@1",
+        "jsr:@std/fmt@1",
+        "jsr:@std/fs@1",
+        "jsr:@std/path@1"
+      ]
+    },
+    "@std/cli@1.0.22": {
+      "integrity": "50d1e4f87887cb8a8afa29b88505ab5081188f5cad3985460c3b471fa49ff21a"
+    },
+    "@std/encoding@1.0.10": {
+      "integrity": "8783c6384a2d13abd5e9e87a7ae0520a30e9f56aeeaa3bdf910a3eaaf5c811a1"
+    },
+    "@std/fmt@1.0.8": {
+      "integrity": "71e1fc498787e4434d213647a6e43e794af4fd393ef8f52062246e06f7e372b7"
+    },
+    "@std/fs@1.0.19": {
+      "integrity": "051968c2b1eae4d2ea9f79a08a3845740ef6af10356aff43d3e2ef11ed09fb06",
+      "dependencies": [
+        "jsr:@std/internal@^1.0.9",
+        "jsr:@std/path@^1.1.1"
+      ]
+    },
+    "@std/html@1.0.4": {
+      "integrity": "eff3497c08164e6ada49b7f81a28b5108087033823153d065e3f89467dd3d50e"
+    },
+    "@std/http@1.0.20": {
+      "integrity": "b5cc33fc001bccce65ed4c51815668c9891c69ccd908295997e983d8f56070a1",
+      "dependencies": [
+        "jsr:@std/cli",
+        "jsr:@std/encoding@^1.0.10",
+        "jsr:@std/fmt@^1.0.8",
+        "jsr:@std/fs@^1.0.19",
+        "jsr:@std/html@^1.0.4",
+        "jsr:@std/media-types",
+        "jsr:@std/net",
+        "jsr:@std/path@^1.1.1",
+        "jsr:@std/streams"
+      ]
+    },
+    "@std/internal@1.0.10": {
+      "integrity": "e3be62ce42cab0e177c27698e5d9800122f67b766a0bea6ca4867886cbde8cf7"
+    },
+    "@std/media-types@1.1.0": {
+      "integrity": "c9d093f0c05c3512932b330e3cc1fe1d627b301db33a4c2c2185c02471d6eaa4"
+    },
+    "@std/net@1.0.6": {
+      "integrity": "110735f93e95bb9feb95790a8b1d1bf69ec0dc74f3f97a00a76ea5efea25500c"
+    },
+    "@std/path@1.1.2": {
+      "integrity": "c0b13b97dfe06546d5e16bf3966b1cadf92e1cc83e56ba5476ad8b498d9e3038",
+      "dependencies": [
+        "jsr:@std/internal@^1.0.10"
+      ]
+    },
+    "@std/streams@1.0.12": {
+      "integrity": "ae925fa1dc459b1abf5cbaa28cc5c7b0485853af3b2a384b0dc22d86e59dfbf4"
+    },
+    "@ts-morph/bootstrap@0.27.0": {
+      "integrity": "b8d7bc8f7942ce853dde4161b28f9aa96769cef3d8eebafb379a81800b9e2448",
+      "dependencies": [
+        "jsr:@ts-morph/common"
+      ]
+    },
+    "@ts-morph/common@0.27.0": {
+      "integrity": "c7b73592d78ce8479b356fd4f3d6ec3c460d77753a8680ff196effea7a939052",
+      "dependencies": [
+        "jsr:@std/fs@1",
+        "jsr:@std/path@1"
+      ]
+    }
+  },
+  "npm": {
+    "@asamuzakjp/css-color@4.0.5_@csstools+css-parser-algorithms@3.0.5__@csstools+css-tokenizer@3.0.4_@csstools+css-tokenizer@3.0.4": {
+      "integrity": "sha512-lMrXidNhPGsDjytDy11Vwlb6OIGrT3CmLg3VWNFyWkLWtijKl7xjvForlh8vuj0SHGjgl4qZEQzUmYTeQA2JFQ==",
+      "dependencies": [
+        "@csstools/css-calc",
+        "@csstools/css-color-parser",
+        "@csstools/css-parser-algorithms",
+        "@csstools/css-tokenizer",
+        "lru-cache"
+      ]
+    },
+    "@asamuzakjp/dom-selector@6.5.7": {
+      "integrity": "sha512-cvdTPsi2qC1c22UppvuVmx/PDwuc6+QQkwt9OnwQD6Uotbh//tb2XDF0OoK2V0F4b8d02LIwNp3BieaDMAhIhA==",
+      "dependencies": [
+        "@asamuzakjp/nwsapi",
+        "bidi-js",
+        "css-tree",
+        "is-potential-custom-element-name",
+        "lru-cache"
+      ]
+    },
+    "@asamuzakjp/nwsapi@2.3.9": {
+      "integrity": "sha512-n8GuYSrI9bF7FFZ/SjhwevlHc8xaVlb/7HmHelnc/PZXBD2ZR49NnN9sMMuDdEGPeeRQ5d0hqlSlEpgCX3Wl0Q=="
+    },
+    "@csstools/color-helpers@5.1.0": {
+      "integrity": "sha512-S11EXWJyy0Mz5SYvRmY8nJYTFFd1LCNV+7cXyAgQtOOuzb4EsgfqDufL+9esx72/eLhsRdGZwaldu/h+E4t4BA=="
+    },
+    "@csstools/css-calc@2.1.4_@csstools+css-parser-algorithms@3.0.5__@csstools+css-tokenizer@3.0.4_@csstools+css-tokenizer@3.0.4": {
+      "integrity": "sha512-3N8oaj+0juUw/1H3YwmDDJXCgTB1gKU6Hc/bB502u9zR0q2vd786XJH9QfrKIEgFlZmhZiq6epXl4rHqhzsIgQ==",
+      "dependencies": [
+        "@csstools/css-parser-algorithms",
+        "@csstools/css-tokenizer"
+      ]
+    },
+    "@csstools/css-color-parser@3.1.0_@csstools+css-parser-algorithms@3.0.5__@csstools+css-tokenizer@3.0.4_@csstools+css-tokenizer@3.0.4": {
+      "integrity": "sha512-nbtKwh3a6xNVIp/VRuXV64yTKnb1IjTAEEh3irzS+HkKjAOYLTGNb9pmVNntZ8iVBHcWDA2Dof0QtPgFI1BaTA==",
+      "dependencies": [
+        "@csstools/color-helpers",
+        "@csstools/css-calc",
+        "@csstools/css-parser-algorithms",
+        "@csstools/css-tokenizer"
+      ]
+    },
+    "@csstools/css-parser-algorithms@3.0.5_@csstools+css-tokenizer@3.0.4": {
+      "integrity": "sha512-DaDeUkXZKjdGhgYaHNJTV9pV7Y9B3b644jCLs9Upc3VeNGg6LWARAT6O+Q+/COo+2gg/bM5rhpMAtf70WqfBdQ==",
+      "dependencies": [
+        "@csstools/css-tokenizer"
+      ]
+    },
+    "@csstools/css-syntax-patches-for-csstree@1.0.14_postcss@8.5.6": {
+      "integrity": "sha512-zSlIxa20WvMojjpCSy8WrNpcZ61RqfTfX3XTaOeVlGJrt/8HF3YbzgFZa01yTbT4GWQLwfTcC3EB8i3XnB647Q==",
+      "dependencies": [
+        "postcss"
+      ]
+    },
+    "@csstools/css-tokenizer@3.0.4": {
+      "integrity": "sha512-Vd/9EVDiu6PPJt9yAh6roZP6El1xHrdvIVGjyBsHR0RYwNHgL7FJPyIIW4fANJNG6FtyZfvlRPpFI4ZM/lubvw=="
+    },
+    "@modelcontextprotocol/sdk@1.18.2_express@5.1.0_zod@3.25.76": {
+      "integrity": "sha512-beedclIvFcCnPrYgHsylqiYJVJ/CI47Vyc4tY8no1/Li/O8U4BTlJfy6ZwxkYwx+Mx10nrgwSVrA7VBbhh4slg==",
+      "dependencies": [
+        "ajv",
+        "content-type",
+        "cors",
+        "cross-spawn",
+        "eventsource",
+        "eventsource-parser",
+        "express",
+        "express-rate-limit",
+        "pkce-challenge",
+        "raw-body",
+        "zod",
+        "zod-to-json-schema"
+      ]
+    },
+    "@mozilla/readability@0.4.4": {
+      "integrity": "sha512-MCgZyANpJ6msfvVMi6+A0UAsvZj//4OHREYUB9f2087uXHVoU+H+SWhuihvb1beKpM323bReQPRio0WNk2+V6g=="
+    },
+    "@types/jsdom@27.0.0": {
+      "integrity": "sha512-NZyFl/PViwKzdEkQg96gtnB8wm+1ljhdDay9ahn4hgb+SfVtPCbm3TlmDUFXTA+MGN3CijicnMhG18SI5H3rFw==",
+      "dependencies": [
+        "@types/node",
+        "@types/tough-cookie",
+        "parse5"
+      ]
+    },
+    "@types/node@24.2.0": {
+      "integrity": "sha512-3xyG3pMCq3oYCNg7/ZP+E1ooTaGB4cG8JWRsqqOYQdbWNY4zbaV0Ennrd7stjiJEFZCaybcIgpTjJWHRfBSIDw==",
+      "dependencies": [
+        "undici-types"
+      ]
+    },
+    "@types/tough-cookie@4.0.5": {
+      "integrity": "sha512-/Ad8+nIOV7Rl++6f1BdKxFSMgmoqEoYbHRpPcx3JEfv8VRsQe9Z4mCXeJBzxs7mbHY/XOZZuXlRNfhpVPbs6ZA=="
+    },
+    "accepts@2.0.0": {
+      "integrity": "sha512-5cvg6CtKwfgdmVqY1WIiXKc3Q1bkRqGLi+2W/6ao+6Y7gu/RCwRuAhGEzh5B4KlszSuTLgZYuqFqo5bImjNKng==",
+      "dependencies": [
+        "mime-types@3.0.1",
+        "negotiator"
+      ]
+    },
+    "agent-base@7.1.4": {
+      "integrity": "sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ=="
+    },
+    "ajv@6.12.6": {
+      "integrity": "sha512-j3fVLgvTo527anyYyJOGTYJbG+vnnQYvE0m5mmkc1TK+nxAppkCLMIL0aZ4dblVCNoGShhm+kzE4ZUykBoMg4g==",
+      "dependencies": [
+        "fast-deep-equal",
+        "fast-json-stable-stringify",
+        "json-schema-traverse",
+        "uri-js"
+      ]
+    },
+    "asynckit@0.4.0": {
+      "integrity": "sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q=="
+    },
+    "axios@1.12.2": {
+      "integrity": "sha512-vMJzPewAlRyOgxV2dU0Cuz2O8zzzx9VYtbJOaBgXFeLc4IV/Eg50n4LowmehOOR61S8ZMpc2K5Sa7g6A4jfkUw==",
+      "dependencies": [
+        "follow-redirects",
+        "form-data",
+        "proxy-from-env"
+      ]
+    },
+    "bidi-js@1.0.3": {
+      "integrity": "sha512-RKshQI1R3YQ+n9YJz2QQ147P66ELpa1FQEg20Dk8oW9t2KgLbpDLLp9aGZ7y8WHSshDknG0bknqGw5/tyCs5tw==",
+      "dependencies": [
+        "require-from-string"
+      ]
+    },
+    "body-parser@2.2.0": {
+      "integrity": "sha512-02qvAaxv8tp7fBa/mw1ga98OGm+eCbqzJOKoRt70sLmfEEi+jyBYVTDGfCL/k06/4EMk/z01gCe7HoCH/f2LTg==",
+      "dependencies": [
+        "bytes",
+        "content-type",
+        "debug",
+        "http-errors",
+        "iconv-lite@0.6.3",
+        "on-finished",
+        "qs",
+        "raw-body",
+        "type-is"
+      ]
+    },
+    "bytes@3.1.2": {
+      "integrity": "sha512-/Nf7TyzTx6S3yRJObOAV7956r8cr2+Oj8AC5dt8wSP3BQAoeX58NoHyCU8P8zGkNXStjTSi6fzO6F0pBdcYbEg=="
+    },
+    "call-bind-apply-helpers@1.0.2": {
+      "integrity": "sha512-Sp1ablJ0ivDkSzjcaJdxEunN5/XvksFJ2sMBFfq6x0ryhQV/2b/KwFe21cMpmHtPOSij8K99/wSfoEuTObmuMQ==",
+      "dependencies": [
+        "es-errors",
+        "function-bind"
+      ]
+    },
+    "call-bound@1.0.4": {
+      "integrity": "sha512-+ys997U96po4Kx/ABpBCqhA9EuxJaQWDQg7295H4hBphv3IZg0boBKuwYpt4YXp6MZ5AmZQnU/tyMTlRpaSejg==",
+      "dependencies": [
+        "call-bind-apply-helpers",
+        "get-intrinsic"
+      ]
+    },
+    "combined-stream@1.0.8": {
+      "integrity": "sha512-FQN4MRfuJeHf7cBbBMJFXhKSDq+2kAArBlmRBvcvFE5BB1HZKXtSFASDhdlz9zOYwxh8lDdnvmMOe/+5cdoEdg==",
+      "dependencies": [
+        "delayed-stream"
+      ]
+    },
+    "content-disposition@1.0.0": {
+      "integrity": "sha512-Au9nRL8VNUut/XSzbQA38+M78dzP4D+eqg3gfJHMIHHYa3bg067xj1KxMUWj+VULbiZMowKngFFbKczUrNJ1mg==",
+      "dependencies": [
+        "safe-buffer"
+      ]
+    },
+    "content-type@1.0.5": {
+      "integrity": "sha512-nTjqfcBFEipKdXCv4YDQWCfmcLZKm81ldF0pAopTvyrFGVbcR6P/VAAd5G7N+0tTr8QqiU0tFadD6FK4NtJwOA=="
+    },
+    "cookie-signature@1.2.2": {
+      "integrity": "sha512-D76uU73ulSXrD1UXF4KE2TMxVVwhsnCgfAyTg9k8P6KGZjlXKrOLe4dJQKI3Bxi5wjesZoFXJWElNWBjPZMbhg=="
+    },
+    "cookie@0.7.2": {
+      "integrity": "sha512-yki5XnKuf750l50uGTllt6kKILY4nQ1eNIQatoXEByZ5dWgnKqbnqmTrBE5B4N7lrMJKQ2ytWMiTO2o0v6Ew/w=="
+    },
+    "cors@2.8.5": {
+      "integrity": "sha512-KIHbLJqu73RGr/hnbrO9uBeixNGuvSQjul/jdFvS/KFSIH1hWVd1ng7zOHx+YrEfInLG7q4n6GHQ9cDtxv/P6g==",
+      "dependencies": [
+        "object-assign",
+        "vary"
+      ]
+    },
+    "cross-spawn@7.0.6": {
+      "integrity": "sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==",
+      "dependencies": [
+        "path-key",
+        "shebang-command",
+        "which"
+      ]
+    },
+    "css-tree@3.1.0": {
+      "integrity": "sha512-0eW44TGN5SQXU1mWSkKwFstI/22X2bG1nYzZTYMAWjylYURhse752YgbE4Cx46AC+bAvI+/dYTPRk1LqSUnu6w==",
+      "dependencies": [
+        "mdn-data",
+        "source-map-js"
+      ]
+    },
+    "cssstyle@5.3.1": {
+      "integrity": "sha512-g5PC9Aiph9eiczFpcgUhd9S4UUO3F+LHGRIi5NUMZ+4xtoIYbHNZwZnWA2JsFGe8OU8nl4WyaEFiZuGuxlutJQ==",
+      "dependencies": [
+        "@asamuzakjp/css-color",
+        "@csstools/css-syntax-patches-for-csstree",
+        "css-tree"
+      ]
+    },
+    "data-urls@6.0.0": {
+      "integrity": "sha512-BnBS08aLUM+DKamupXs3w2tJJoqU+AkaE/+6vQxi/G/DPmIZFJJp9Dkb1kM03AZx8ADehDUZgsNxju3mPXZYIA==",
+      "dependencies": [
+        "whatwg-mimetype",
+        "whatwg-url"
+      ]
+    },
+    "debug@4.4.3": {
+      "integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
+      "dependencies": [
+        "ms"
+      ]
+    },
+    "decimal.js@10.6.0": {
+      "integrity": "sha512-YpgQiITW3JXGntzdUmyUR1V812Hn8T1YVXhCu+wO3OpS4eU9l4YdD3qjyiKdV6mvV29zapkMeD390UVEf2lkUg=="
+    },
+    "delayed-stream@1.0.0": {
+      "integrity": "sha512-ZySD7Nf91aLB0RxL4KGrKHBXl7Eds1DAmEdcoVawXnLD7SDhpNgtuII2aAkg7a7QS41jxPSZ17p4VdGnMHk3MQ=="
+    },
+    "depd@2.0.0": {
+      "integrity": "sha512-g7nH6P6dyDioJogAAGprGpCtVImJhpPk/roCzdb3fIh61/s/nPsfR6onyMwkCAR/OlC3yBC0lESvUoQEAssIrw=="
+    },
+    "dunder-proto@1.0.1": {
+      "integrity": "sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==",
+      "dependencies": [
+        "call-bind-apply-helpers",
+        "es-errors",
+        "gopd"
+      ]
+    },
+    "ee-first@1.1.1": {
+      "integrity": "sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow=="
+    },
+    "encodeurl@2.0.0": {
+      "integrity": "sha512-Q0n9HRi4m6JuGIV1eFlmvJB7ZEVxu93IrMyiMsGC0lrMJMWzRgx6WGquyfQgZVb31vhGgXnfmPNNXmxnOkRBrg=="
+    },
+    "entities@6.0.1": {
+      "integrity": "sha512-aN97NXWF6AWBTahfVOIrB/NShkzi5H7F9r1s9mD3cDj4Ko5f2qhhVoYMibXF7GlLveb/D2ioWay8lxI97Ven3g=="
+    },
+    "es-define-property@1.0.1": {
+      "integrity": "sha512-e3nRfgfUZ4rNGL232gUgX06QNyyez04KdjFrF+LTRoOXmrOgFKDg4BCdsjW8EnT69eqdYGmRpJwiPVYNrCaW3g=="
+    },
+    "es-errors@1.3.0": {
+      "integrity": "sha512-Zf5H2Kxt2xjTvbJvP2ZWLEICxA6j+hAmMzIlypy4xcBg1vKVnx89Wy0GbS+kf5cwCVFFzdCFh2XSCFNULS6csw=="
+    },
+    "es-object-atoms@1.1.1": {
+      "integrity": "sha512-FGgH2h8zKNim9ljj7dankFPcICIK9Cp5bm+c2gQSYePhpaG5+esrLODihIorn+Pe6FGJzWhXQotPv73jTaldXA==",
+      "dependencies": [
+        "es-errors"
+      ]
+    },
+    "es-set-tostringtag@2.1.0": {
+      "integrity": "sha512-j6vWzfrGVfyXxge+O0x5sh6cvxAog0a/4Rdd2K36zCMV5eJ+/+tOAngRO8cODMNWbVRdVlmGZQL2YS3yR8bIUA==",
+      "dependencies": [
+        "es-errors",
+        "get-intrinsic",
+        "has-tostringtag",
+        "hasown"
+      ]
+    },
+    "escape-html@1.0.3": {
+      "integrity": "sha512-NiSupZ4OeuGwr68lGIeym/ksIZMJodUGOSCZ/FSnTxcrekbvqrgdUxlJOMpijaKZVjAJrWrGs/6Jy8OMuyj9ow=="
+    },
+    "etag@1.8.1": {
+      "integrity": "sha512-aIL5Fx7mawVa300al2BnEE4iNvo1qETxLrPI/o05L7z6go7fCw1J6EQmbK4FmJ2AS7kgVF/KEZWufBfdClMcPg=="
+    },
+    "eventsource-parser@3.0.6": {
+      "integrity": "sha512-Vo1ab+QXPzZ4tCa8SwIHJFaSzy4R6SHf7BY79rFBDf0idraZWAkYrDjDj8uWaSm3S2TK+hJ7/t1CEmZ7jXw+pg=="
+    },
+    "eventsource@3.0.7": {
+      "integrity": "sha512-CRT1WTyuQoD771GW56XEZFQ/ZoSfWid1alKGDYMmkt2yl8UXrVR4pspqWNEcqKvVIzg6PAltWjxcSSPrboA4iA==",
+      "dependencies": [
+        "eventsource-parser"
+      ]
+    },
+    "express-rate-limit@7.5.1_express@5.1.0": {
+      "integrity": "sha512-7iN8iPMDzOMHPUYllBEsQdWVB6fPDMPqwjBaFrgr4Jgr/+okjvzAy+UHlYYL/Vs0OsOrMkwS6PJDkFlJwoxUnw==",
+      "dependencies": [
+        "express"
+      ]
+    },
+    "express@5.1.0": {
+      "integrity": "sha512-DT9ck5YIRU+8GYzzU5kT3eHGA5iL+1Zd0EutOmTE9Dtk+Tvuzd23VBU+ec7HPNSTxXYO55gPV/hq4pSBJDjFpA==",
+      "dependencies": [
+        "accepts",
+        "body-parser",
+        "content-disposition",
+        "content-type",
+        "cookie",
+        "cookie-signature",
+        "debug",
+        "encodeurl",
+        "escape-html",
+        "etag",
+        "finalhandler",
+        "fresh",
+        "http-errors",
+        "merge-descriptors",
+        "mime-types@3.0.1",
+        "on-finished",
+        "once",
+        "parseurl",
+        "proxy-addr",
+        "qs",
+        "range-parser",
+        "router",
+        "send",
+        "serve-static",
+        "statuses@2.0.2",
+        "type-is",
+        "vary"
+      ]
+    },
+    "fast-deep-equal@3.1.3": {
+      "integrity": "sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q=="
+    },
+    "fast-json-stable-stringify@2.1.0": {
+      "integrity": "sha512-lhd/wF+Lk98HZoTCtlVraHtfh5XYijIjalXck7saUtuanSDyLMxnHhSXEDJqHxD7msR8D0uCmqlkwjCV8xvwHw=="
+    },
+    "finalhandler@2.1.0": {
+      "integrity": "sha512-/t88Ty3d5JWQbWYgaOGCCYfXRwV1+be02WqYYlL6h0lEiUAMPM8o8qKGO01YIkOHzka2up08wvgYD0mDiI+q3Q==",
+      "dependencies": [
+        "debug",
+        "encodeurl",
+        "escape-html",
+        "on-finished",
+        "parseurl",
+        "statuses@2.0.2"
+      ]
+    },
+    "follow-redirects@1.15.11": {
+      "integrity": "sha512-deG2P0JfjrTxl50XGCDyfI97ZGVCxIpfKYmfyrQ54n5FO/0gfIES8C/Psl6kWVDolizcaaxZJnTS0QSMxvnsBQ=="
+    },
+    "form-data@4.0.4": {
+      "integrity": "sha512-KrGhL9Q4zjj0kiUt5OO4Mr/A/jlI2jDYs5eHBpYHPcBEVSiipAvn2Ko2HnPe20rmcuuvMHNdZFp+4IlGTMF0Ow==",
+      "dependencies": [
+        "asynckit",
+        "combined-stream",
+        "es-set-tostringtag",
+        "hasown",
+        "mime-types@2.1.35"
+      ]
+    },
+    "forwarded@0.2.0": {
+      "integrity": "sha512-buRG0fpBtRHSTCOASe6hD258tEubFoRLb4ZNA6NxMVHNw2gOcwHo9wyablzMzOA5z9xA9L1KNjk/Nt6MT9aYow=="
+    },
+    "fresh@2.0.0": {
+      "integrity": "sha512-Rx/WycZ60HOaqLKAi6cHRKKI7zxWbJ31MhntmtwMoaTeF7XFH9hhBp8vITaMidfljRQ6eYWCKkaTK+ykVJHP2A=="
+    },
+    "function-bind@1.1.2": {
+      "integrity": "sha512-7XHNxH7qX9xG5mIwxkhumTox/MIRNcOgDrxWsMt2pAr23WHp6MrRlN7FBSFpCpr+oVO0F744iUgR82nJMfG2SA=="
+    },
+    "get-intrinsic@1.3.0": {
+      "integrity": "sha512-9fSjSaos/fRIVIp+xSJlE6lfwhES7LNtKaCBIamHsjr2na1BiABJPo0mOjjz8GJDURarmCPGqaiVg5mfjb98CQ==",
+      "dependencies": [
+        "call-bind-apply-helpers",
+        "es-define-property",
+        "es-errors",
+        "es-object-atoms",
+        "function-bind",
+        "get-proto",
+        "gopd",
+        "has-symbols",
+        "hasown",
+        "math-intrinsics"
+      ]
+    },
+    "get-proto@1.0.1": {
+      "integrity": "sha512-sTSfBjoXBp89JvIKIefqw7U2CCebsc74kiY6awiGogKtoSGbgjYE/G/+l9sF3MWFPNc9IcoOC4ODfKHfxFmp0g==",
+      "dependencies": [
+        "dunder-proto",
+        "es-object-atoms"
+      ]
+    },
+    "gopd@1.2.0": {
+      "integrity": "sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg=="
+    },
+    "has-symbols@1.1.0": {
+      "integrity": "sha512-1cDNdwJ2Jaohmb3sg4OmKaMBwuC48sYni5HUw2DvsC8LjGTLK9h+eb1X6RyuOHe4hT0ULCW68iomhjUoKUqlPQ=="
+    },
+    "has-tostringtag@1.0.2": {
+      "integrity": "sha512-NqADB8VjPFLM2V0VvHUewwwsw0ZWBaIdgo+ieHtK3hasLz4qeCRjYcqfB6AQrBggRKppKF8L52/VqdVsO47Dlw==",
+      "dependencies": [
+        "has-symbols"
+      ]
+    },
+    "hasown@2.0.2": {
+      "integrity": "sha512-0hJU9SCPvmMzIBdZFqNPXWa6dqh7WdH0cII9y+CyS8rG3nL48Bclra9HmKhVVUHyPWNH5Y7xDwAB7bfgSjkUMQ==",
+      "dependencies": [
+        "function-bind"
+      ]
+    },
+    "html-encoding-sniffer@4.0.0": {
+      "integrity": "sha512-Y22oTqIU4uuPgEemfz7NDJz6OeKf12Lsu+QC+s3BVpda64lTiMYCyGwg5ki4vFxkMwQdeZDl2adZoqUgdFuTgQ==",
+      "dependencies": [
+        "whatwg-encoding"
+      ]
+    },
+    "html-to-md@0.8.8": {
+      "integrity": "sha512-lgK3KKagobOguNi1XOfNaTtFSsjySir1CPfzewzVUjFM4x0RASnyZu47Hoe9nStpWFwpOwIrdxXzhxLIRbWllQ=="
+    },
+    "http-errors@2.0.0": {
+      "integrity": "sha512-FtwrG/euBzaEjYeRqOgly7G0qviiXoJWnvEH2Z1plBdXgbyjv34pHTSb9zoeHMyDy33+DWy5Wt9Wo+TURtOYSQ==",
+      "dependencies": [
+        "depd",
+        "inherits",
+        "setprototypeof",
+        "statuses@2.0.1",
+        "toidentifier"
+      ]
+    },
+    "http-proxy-agent@7.0.2": {
+      "integrity": "sha512-T1gkAiYYDWYx3V5Bmyu7HcfcvL7mUrTWiM6yOfa3PIphViJ/gFPbvidQ+veqSOHci/PxBcDabeUNCzpOODJZig==",
+      "dependencies": [
+        "agent-base",
+        "debug"
+      ]
+    },
+    "https-proxy-agent@7.0.6": {
+      "integrity": "sha512-vK9P5/iUfdl95AI+JVyUuIcVtd4ofvtrOr3HNtM2yxC9bnMbEdp3x01OhQNnjb8IJYi38VlTE3mBXwcfvywuSw==",
+      "dependencies": [
+        "agent-base",
+        "debug"
+      ]
+    },
+    "iconv-lite@0.6.3": {
+      "integrity": "sha512-4fCk79wshMdzMp2rH06qWrJE4iolqLhCUH+OiuIgU++RB0+94NlDL81atO7GX55uUKueo0txHNtvEyI6D7WdMw==",
+      "dependencies": [
+        "safer-buffer"
+      ]
+    },
+    "iconv-lite@0.7.0": {
+      "integrity": "sha512-cf6L2Ds3h57VVmkZe+Pn+5APsT7FpqJtEhhieDCvrE2MK5Qk9MyffgQyuxQTm6BChfeZNtcOLHp9IcWRVcIcBQ==",
+      "dependencies": [
+        "safer-buffer"
+      ]
+    },
+    "inherits@2.0.4": {
+      "integrity": "sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ=="
+    },
+    "ipaddr.js@1.9.1": {
+      "integrity": "sha512-0KI/607xoxSToH7GjN1FfSbLoU0+btTicjsQSWQlh/hZykN8KpmMf7uYwPW3R+akZ6R/w18ZlXSHBYXiYUPO3g=="
+    },
+    "is-potential-custom-element-name@1.0.1": {
+      "integrity": "sha512-bCYeRA2rVibKZd+s2625gGnGF/t7DSqDs4dP7CrLA1m7jKWz6pps0LpYLJN8Q64HtmPKJ1hrN3nzPNKFEKOUiQ=="
+    },
+    "is-promise@4.0.0": {
+      "integrity": "sha512-hvpoI6korhJMnej285dSg6nu1+e6uxs7zG3BYAm5byqDsgJNWwxzM6z6iZiAgQR4TJ30JmBTOwqZUw3WlyH3AQ=="
+    },
+    "isexe@2.0.0": {
+      "integrity": "sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw=="
+    },
+    "jsdom@27.0.0": {
+      "integrity": "sha512-lIHeR1qlIRrIN5VMccd8tI2Sgw6ieYXSVktcSHaNe3Z5nE/tcPQYQWOq00wxMvYOsz+73eAkNenVvmPC6bba9A==",
+      "dependencies": [
+        "@asamuzakjp/dom-selector",
+        "cssstyle",
+        "data-urls",
+        "decimal.js",
+        "html-encoding-sniffer",
+        "http-proxy-agent",
+        "https-proxy-agent",
+        "is-potential-custom-element-name",
+        "parse5",
+        "rrweb-cssom",
+        "saxes",
+        "symbol-tree",
+        "tough-cookie",
+        "w3c-xmlserializer",
+        "webidl-conversions",
+        "whatwg-encoding",
+        "whatwg-mimetype",
+        "whatwg-url",
+        "ws",
+        "xml-name-validator"
+      ]
+    },
+    "json-schema-traverse@0.4.1": {
+      "integrity": "sha512-xbbCH5dCYU5T8LcEhhuh7HJ88HXuW3qsI3Y0zOZFKfZEHcpWiHU/Jxzk629Brsab/mMiHQti9wMP+845RPe3Vg=="
+    },
+    "lru-cache@11.2.2": {
+      "integrity": "sha512-F9ODfyqML2coTIsQpSkRHnLSZMtkU8Q+mSfcaIyKwy58u+8k5nvAYeiNhsyMARvzNcXJ9QfWVrcPsC9e9rAxtg=="
+    },
+    "math-intrinsics@1.1.0": {
+      "integrity": "sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g=="
+    },
+    "mdn-data@2.12.2": {
+      "integrity": "sha512-IEn+pegP1aManZuckezWCO+XZQDplx1366JoVhTpMpBB1sPey/SbveZQUosKiKiGYjg1wH4pMlNgXbCiYgihQA=="
+    },
+    "media-typer@1.1.0": {
+      "integrity": "sha512-aisnrDP4GNe06UcKFnV5bfMNPBUw4jsLGaWwWfnH3v02GnBuXX2MCVn5RbrWo0j3pczUilYblq7fQ7Nw2t5XKw=="
+    },
+    "merge-descriptors@2.0.0": {
+      "integrity": "sha512-Snk314V5ayFLhp3fkUREub6WtjBfPdCPY1Ln8/8munuLuiYhsABgBVWsozAG+MWMbVEvcdcpbi9R7ww22l9Q3g=="
+    },
+    "mime-db@1.52.0": {
+      "integrity": "sha512-sPU4uV7dYlvtWJxwwxHD0PuihVNiE7TyAbQ5SWxDCB9mUYvOgroQOwYQQOKPJ8CIbE+1ETVlOoK1UC2nU3gYvg=="
+    },
+    "mime-db@1.54.0": {
+      "integrity": "sha512-aU5EJuIN2WDemCcAp2vFBfp/m4EAhWJnUNSSw0ixs7/kXbd6Pg64EmwJkNdFhB8aWt1sH2CTXrLxo/iAGV3oPQ=="
+    },
+    "mime-types@2.1.35": {
+      "integrity": "sha512-ZDY+bPm5zTTF+YpCrAU9nK0UgICYPT0QtT1NZWFv4s++TNkcgVaT0g6+4R2uI4MjQjzysHB1zxuWL50hzaeXiw==",
+      "dependencies": [
+        "mime-db@1.52.0"
+      ]
+    },
+    "mime-types@3.0.1": {
+      "integrity": "sha512-xRc4oEhT6eaBpU1XF7AjpOFD+xQmXNB5OVKwp4tqCuBpHLS/ZbBDrc07mYTDqVMg6PfxUjjNp85O6Cd2Z/5HWA==",
+      "dependencies": [
+        "mime-db@1.54.0"
+      ]
+    },
+    "ms@2.1.3": {
+      "integrity": "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA=="
+    },
+    "nanoid@3.3.11": {
+      "integrity": "sha512-N8SpfPUnUp1bK+PMYW8qSWdl9U+wwNWI4QKxOYDy9JAro3WMX7p2OeVRF9v+347pnakNevPmiHhNmZ2HbFA76w==",
+      "bin": true
+    },
+    "negotiator@1.0.0": {
+      "integrity": "sha512-8Ofs/AUQh8MaEcrlq5xOX0CQ9ypTF5dl78mjlMNfOK08fzpgTHQRQPBxcPlEtIw0yRpws+Zo/3r+5WRby7u3Gg=="
+    },
+    "object-assign@4.1.1": {
+      "integrity": "sha512-rJgTQnkUnH1sFw8yT6VSU3zD3sWmu6sZhIseY8VX+GRu3P6F7Fu+JNDoXfklElbLJSnc3FUQHVe4cU5hj+BcUg=="
+    },
+    "object-inspect@1.13.4": {
+      "integrity": "sha512-W67iLl4J2EXEGTbfeHCffrjDfitvLANg0UlX3wFUUSTx92KXRFegMHUVgSqE+wvhAbi4WqjGg9czysTV2Epbew=="
+    },
+    "on-finished@2.4.1": {
+      "integrity": "sha512-oVlzkg3ENAhCk2zdv7IJwd/QUD4z2RxRwpkcGY8psCVcCYZNq4wYnVWALHM+brtuJjePWiYF/ClmuDr8Ch5+kg==",
+      "dependencies": [
+        "ee-first"
+      ]
+    },
+    "once@1.4.0": {
+      "integrity": "sha512-lNaJgI+2Q5URQBkccEKHTQOPaXdUxnZZElQTZY0MFUAuaEqe1E+Nyvgdz/aIyNi6Z9MzO5dv1H8n58/GELp3+w==",
+      "dependencies": [
+        "wrappy"
+      ]
+    },
+    "parse5@7.3.0": {
+      "integrity": "sha512-IInvU7fabl34qmi9gY8XOVxhYyMyuH2xUNpb2q8/Y+7552KlejkRvqvD19nMoUW/uQGGbqNpA6Tufu5FL5BZgw==",
+      "dependencies": [
+        "entities"
+      ]
+    },
+    "parseurl@1.3.3": {
+      "integrity": "sha512-CiyeOxFT/JZyN5m0z9PfXw4SCBJ6Sygz1Dpl0wqjlhDEGGBP1GnsUVEL0p63hoG1fcj3fHynXi9NYO4nWOL+qQ=="
+    },
+    "path-key@3.1.1": {
+      "integrity": "sha512-ojmeN0qd+y0jszEtoY48r0Peq5dwMEkIlCOu6Q5f41lfkswXuKtYrhgoTpLnyIcHm24Uhqx+5Tqm2InSwLhE6Q=="
+    },
+    "path-to-regexp@8.3.0": {
+      "integrity": "sha512-7jdwVIRtsP8MYpdXSwOS0YdD0Du+qOoF/AEPIt88PcCFrZCzx41oxku1jD88hZBwbNUIEfpqvuhjFaMAqMTWnA=="
+    },
+    "picocolors@1.1.1": {
+      "integrity": "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA=="
+    },
+    "pkce-challenge@5.0.0": {
+      "integrity": "sha512-ueGLflrrnvwB3xuo/uGob5pd5FN7l0MsLf0Z87o/UQmRtwjvfylfc9MurIxRAWywCYTgrvpXBcqjV4OfCYGCIQ=="
+    },
+    "postcss@8.5.6": {
+      "integrity": "sha512-3Ybi1tAuwAP9s0r1UQ2J4n5Y0G05bJkpUIO0/bI9MhwmD70S5aTWbXGBwxHrelT+XM1k6dM0pk+SwNkpTRN7Pg==",
+      "dependencies": [
+        "nanoid",
+        "picocolors",
+        "source-map-js"
+      ]
+    },
+    "proxy-addr@2.0.7": {
+      "integrity": "sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==",
+      "dependencies": [
+        "forwarded",
+        "ipaddr.js"
+      ]
+    },
+    "proxy-from-env@1.1.0": {
+      "integrity": "sha512-D+zkORCbA9f1tdWRK0RaCR3GPv50cMxcrz4X8k5LTSUD1Dkw47mKJEZQNunItRTkWwgtaUSo1RVFRIG9ZXiFYg=="
+    },
+    "punycode@2.3.1": {
+      "integrity": "sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg=="
+    },
+    "qs@6.14.0": {
+      "integrity": "sha512-YWWTjgABSKcvs/nWBi9PycY/JiPJqOD4JA6o9Sej2AtvSGarXxKC3OQSk4pAarbdQlKAh5D4FCQkJNkW+GAn3w==",
+      "dependencies": [
+        "side-channel"
+      ]
+    },
+    "range-parser@1.2.1": {
+      "integrity": "sha512-Hrgsx+orqoygnmhFbKaHE6c296J+HTAQXoxEF6gNupROmmGJRoyzfG3ccAveqCBrwr/2yxQ5BVd/GTl5agOwSg=="
+    },
+    "raw-body@3.0.1": {
+      "integrity": "sha512-9G8cA+tuMS75+6G/TzW8OtLzmBDMo8p1JRxN5AZ+LAp8uxGA8V8GZm4GQ4/N5QNQEnLmg6SS7wyuSmbKepiKqA==",
+      "dependencies": [
+        "bytes",
+        "http-errors",
+        "iconv-lite@0.7.0",
+        "unpipe"
+      ]
+    },
+    "require-from-string@2.0.2": {
+      "integrity": "sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw=="
+    },
+    "router@2.2.0": {
+      "integrity": "sha512-nLTrUKm2UyiL7rlhapu/Zl45FwNgkZGaCpZbIHajDYgwlJCOzLSk+cIPAnsEqV955GjILJnKbdQC1nVPz+gAYQ==",
+      "dependencies": [
+        "debug",
+        "depd",
+        "is-promise",
+        "parseurl",
+        "path-to-regexp"
+      ]
+    },
+    "rrweb-cssom@0.8.0": {
+      "integrity": "sha512-guoltQEx+9aMf2gDZ0s62EcV8lsXR+0w8915TC3ITdn2YueuNjdAYh/levpU9nFaoChh9RUS5ZdQMrKfVEN9tw=="
+    },
+    "safe-buffer@5.2.1": {
+      "integrity": "sha512-rp3So07KcdmmKbGvgaNxQSJr7bGVSVk5S9Eq1F+ppbRo70+YeaDxkw5Dd8NPN+GD6bjnYm2VuPuCXmpuYvmCXQ=="
+    },
+    "safer-buffer@2.1.2": {
+      "integrity": "sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg=="
+    },
+    "saxes@6.0.0": {
+      "integrity": "sha512-xAg7SOnEhrm5zI3puOOKyy1OMcMlIJZYNJY7xLBwSze0UjhPLnWfj2GF2EpT0jmzaJKIWKHLsaSSajf35bcYnA==",
+      "dependencies": [
+        "xmlchars"
+      ]
+    },
+    "send@1.2.0": {
+      "integrity": "sha512-uaW0WwXKpL9blXE2o0bRhoL2EGXIrZxQ2ZQ4mgcfoBxdFmQold+qWsD2jLrfZ0trjKL6vOw0j//eAwcALFjKSw==",
+      "dependencies": [
+        "debug",
+        "encodeurl",
+        "escape-html",
+        "etag",
+        "fresh",
+        "http-errors",
+        "mime-types@3.0.1",
+        "ms",
+        "on-finished",
+        "range-parser",
+        "statuses@2.0.2"
+      ]
+    },
+    "serve-static@2.2.0": {
+      "integrity": "sha512-61g9pCh0Vnh7IutZjtLGGpTA355+OPn2TyDv/6ivP2h/AdAVX9azsoxmg2/M6nZeQZNYBEwIcsne1mJd9oQItQ==",
+      "dependencies": [
+        "encodeurl",
+        "escape-html",
+        "parseurl",
+        "send"
+      ]
+    },
+    "setprototypeof@1.2.0": {
+      "integrity": "sha512-E5LDX7Wrp85Kil5bhZv46j8jOeboKq5JMmYM3gVGdGH8xFpPWXUMsNrlODCrkoxMEeNi/XZIwuRvY4XNwYMJpw=="
+    },
+    "shebang-command@2.0.0": {
+      "integrity": "sha512-kHxr2zZpYtdmrN1qDjrrX/Z1rR1kG8Dx+gkpK1G4eXmvXswmcE1hTWBWYUzlraYw1/yZp6YuDY77YtvbN0dmDA==",
+      "dependencies": [
+        "shebang-regex"
+      ]
+    },
+    "shebang-regex@3.0.0": {
+      "integrity": "sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A=="
+    },
+    "side-channel-list@1.0.0": {
+      "integrity": "sha512-FCLHtRD/gnpCiCHEiJLOwdmFP+wzCmDEkc9y7NsYxeF4u7Btsn1ZuwgwJGxImImHicJArLP4R0yX4c2KCrMrTA==",
+      "dependencies": [
+        "es-errors",
+        "object-inspect"
+      ]
+    },
+    "side-channel-map@1.0.1": {
+      "integrity": "sha512-VCjCNfgMsby3tTdo02nbjtM/ewra6jPHmpThenkTYh8pG9ucZ/1P8So4u4FGBek/BjpOVsDCMoLA/iuBKIFXRA==",
+      "dependencies": [
+        "call-bound",
+        "es-errors",
+        "get-intrinsic",
+        "object-inspect"
+      ]
+    },
+    "side-channel-weakmap@1.0.2": {
+      "integrity": "sha512-WPS/HvHQTYnHisLo9McqBHOJk2FkHO/tlpvldyrnem4aeQp4hai3gythswg6p01oSoTl58rcpiFAjF2br2Ak2A==",
+      "dependencies": [
+        "call-bound",
+        "es-errors",
+        "get-intrinsic",
+        "object-inspect",
+        "side-channel-map"
+      ]
+    },
+    "side-channel@1.1.0": {
+      "integrity": "sha512-ZX99e6tRweoUXqR+VBrslhda51Nh5MTQwou5tnUDgbtyM0dBgmhEDtWGP/xbKn6hqfPRHujUNwz5fy/wbbhnpw==",
+      "dependencies": [
+        "es-errors",
+        "object-inspect",
+        "side-channel-list",
+        "side-channel-map",
+        "side-channel-weakmap"
+      ]
+    },
+    "source-map-js@1.2.1": {
+      "integrity": "sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA=="
+    },
+    "statuses@2.0.1": {
+      "integrity": "sha512-RwNA9Z/7PrK06rYLIzFMlaF+l73iwpzsqRIFgbMLbTcLD6cOao82TaWefPXQvB2fOC4AjuYSEndS7N/mTCbkdQ=="
+    },
+    "statuses@2.0.2": {
+      "integrity": "sha512-DvEy55V3DB7uknRo+4iOGT5fP1slR8wQohVdknigZPMpMstaKJQWhwiYBACJE3Ul2pTnATihhBYnRhZQHGBiRw=="
+    },
+    "symbol-tree@3.2.4": {
+      "integrity": "sha512-9QNk5KwDF+Bvz+PyObkmSYjI5ksVUYtjW7AU22r2NKcfLJcXp96hkDWU3+XndOsUb+AQ9QhfzfCT2O+CNWT5Tw=="
+    },
+    "tldts-core@7.0.16": {
+      "integrity": "sha512-XHhPmHxphLi+LGbH0G/O7dmUH9V65OY20R7vH8gETHsp5AZCjBk9l8sqmRKLaGOxnETU7XNSDUPtewAy/K6jbA=="
+    },
+    "tldts@7.0.16": {
+      "integrity": "sha512-5bdPHSwbKTeHmXrgecID4Ljff8rQjv7g8zKQPkCozRo2HWWni+p310FSn5ImI+9kWw9kK4lzOB5q/a6iv0IJsw==",
+      "dependencies": [
+        "tldts-core"
+      ],
+      "bin": true
+    },
+    "toidentifier@1.0.1": {
+      "integrity": "sha512-o5sSPKEkg/DIQNmH43V0/uerLrpzVedkUh8tGNvaeXpfpuwjKenlSox/2O/BTlZUtEe+JG7s5YhEz608PlAHRA=="
+    },
+    "tough-cookie@6.0.0": {
+      "integrity": "sha512-kXuRi1mtaKMrsLUxz3sQYvVl37B0Ns6MzfrtV5DvJceE9bPyspOqk9xxv7XbZWcfLWbFmm997vl83qUWVJA64w==",
+      "dependencies": [
+        "tldts"
+      ]
+    },
+    "tr46@5.1.1": {
+      "integrity": "sha512-hdF5ZgjTqgAntKkklYw0R03MG2x/bSzTtkxmIRw/sTNV8YXsCJ1tfLAX23lhxhHJlEf3CRCOCGGWw3vI3GaSPw==",
+      "dependencies": [
+        "punycode"
+      ]
+    },
+    "type-is@2.0.1": {
+      "integrity": "sha512-OZs6gsjF4vMp32qrCbiVSkrFmXtG/AZhY3t0iAMrMBiAZyV9oALtXO8hsrHbMXF9x6L3grlFuwW2oAz7cav+Gw==",
+      "dependencies": [
+        "content-type",
+        "media-typer",
+        "mime-types@3.0.1"
+      ]
+    },
+    "undici-types@7.10.0": {
+      "integrity": "sha512-t5Fy/nfn+14LuOc2KNYg75vZqClpAiqscVvMygNnlsHBFpSXdJaYtXMcdNLpl/Qvc3P2cB3s6lOV51nqsFq4ag=="
+    },
+    "unpipe@1.0.0": {
+      "integrity": "sha512-pjy2bYhSsufwWlKwPc+l3cN7+wuJlK6uz0YdJEOlQDbl6jo/YlPi4mb8agUkVC8BF7V8NuzeyPNqRksA3hztKQ=="
+    },
+    "uri-js@4.4.1": {
+      "integrity": "sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==",
+      "dependencies": [
+        "punycode"
+      ]
+    },
+    "vary@1.1.2": {
+      "integrity": "sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg=="
+    },
+    "w3c-xmlserializer@5.0.0": {
+      "integrity": "sha512-o8qghlI8NZHU1lLPrpi2+Uq7abh4GGPpYANlalzWxyWteJOCsr/P+oPBA49TOLu5FTZO4d3F9MnWJfiMo4BkmA==",
+      "dependencies": [
+        "xml-name-validator"
+      ]
+    },
+    "webidl-conversions@8.0.0": {
+      "integrity": "sha512-n4W4YFyz5JzOfQeA8oN7dUYpR+MBP3PIUsn2jLjWXwK5ASUzt0Jc/A5sAUZoCYFJRGF0FBKJ+1JjN43rNdsQzA=="
+    },
+    "whatwg-encoding@3.1.1": {
+      "integrity": "sha512-6qN4hJdMwfYBtE3YBTTHhoeuUrDBPZmbQaxWAqSALV/MeEnR5z1xd8UKud2RAkFoPkmB+hli1TZSnyi84xz1vQ==",
+      "dependencies": [
+        "iconv-lite@0.6.3"
+      ]
+    },
+    "whatwg-mimetype@4.0.0": {
+      "integrity": "sha512-QaKxh0eNIi2mE9p2vEdzfagOKHCcj1pJ56EEHGQOVxp8r9/iszLUUV7v89x9O1p/T+NlTM5W7jW6+cz4Fq1YVg=="
+    },
+    "whatwg-url@15.0.0": {
+      "integrity": "sha512-+0q+Pc6oUhtbbeUfuZd4heMNOLDJDdagYxv756mCf9vnLF+NTj4zvv5UyYNkHJpc3CJIesMVoEIOdhi7L9RObA==",
+      "dependencies": [
+        "tr46",
+        "webidl-conversions"
+      ]
+    },
+    "which@2.0.2": {
+      "integrity": "sha512-BLI3Tl1TW3Pvl70l3yq3Y64i+awpwXqsGBYWkkqMtnbXgrMD+yj7rhW0kuEDxzJaYXGjEW5ogapKNMEKNMjibA==",
+      "dependencies": [
+        "isexe"
+      ],
+      "bin": true
+    },
+    "wrappy@1.0.2": {
+      "integrity": "sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ=="
+    },
+    "ws@8.18.3": {
+      "integrity": "sha512-PEIGCY5tSlUt50cqyMXfCzX+oOPqN0vuGqWzbcJ2xvnkzkq46oOpz7dQaTDBdfICb4N14+GARUDw2XV2N4tvzg=="
+    },
+    "xml-name-validator@5.0.0": {
+      "integrity": "sha512-EvGK8EJ3DhaHfbRlETOWAS5pO9MZITeauHKJyb8wyajUfQUenkIg2MvLDTZ4T/TgIcm3HU0TFBgWWboAZ30UHg=="
+    },
+    "xmlchars@2.2.0": {
+      "integrity": "sha512-JZnDKK8B0RCDw84FNdDAIpZK+JuJw+s7Lz8nksI7SIuU3UXJJslUthsi+uWBUYOwPFwW7W7PRLRfUKpxjtjFCw=="
+    },
+    "zod-to-json-schema@3.24.6_zod@3.25.76": {
+      "integrity": "sha512-h/z3PKvcTcTetyjl1fkj79MHNEjm+HpD6NXheWjzOekY7kV+lwDYnHw+ivHkijnCSMz1yJaWBD9vu/Fcmk+vEg==",
+      "dependencies": [
+        "zod"
+      ]
+    },
+    "zod@3.25.76": {
+      "integrity": "sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ=="
+    }
+  },
+  "redirects": {
+    "https://deno.land/x/deno_dom/deno-dom-wasm.ts": "https://deno.land/x/deno_dom@v0.1.56/deno-dom-wasm.ts"
+  },
+  "remote": {
+    "https://deno.land/x/deno_dom@v0.1.45/build/deno-wasm/deno-wasm.js": "d6841a06342eb6a2798ef28de79ad69c0f2fa349fa04d3ca45e5fcfbf50a9340",
+    "https://deno.land/x/deno_dom@v0.1.45/deno-dom-wasm.ts": "a33d160421bbb6e3104285ea5ebf33352b7ad50d82ea8765e3cf65f972b25119",
+    "https://deno.land/x/deno_dom@v0.1.45/src/api.ts": "0ff5790f0a3eeecb4e00b7d8fbfa319b165962cf6d0182a65ba90f158d74f7d7",
+    "https://deno.land/x/deno_dom@v0.1.45/src/constructor-lock.ts": "59714df7e0571ec7bd338903b1f396202771a6d4d7f55a452936bd0de9deb186",
+    "https://deno.land/x/deno_dom@v0.1.45/src/deserialize.ts": "1cf4096678d8afed8ed28dbad690504c4d2c28149ba768b26eacd1416873425b",
+    "https://deno.land/x/deno_dom@v0.1.45/src/dom/document-fragment.ts": "1c7352a3c816587ed7fad574b42636198f680f17abc3836fcfe7799b31e7718f",
+    "https://deno.land/x/deno_dom@v0.1.45/src/dom/document.ts": "a182727dd9179e5712e31be66f4f72b766a5b714c765a75950babe6dd756b4ee",
+    "https://deno.land/x/deno_dom@v0.1.45/src/dom/dom-parser.ts": "609097b426f8c2358f3e5d2bca55ed026cf26cdf86562e94130dfdb0f2537f92",
+    "https://deno.land/x/deno_dom@v0.1.45/src/dom/element.ts": "d5371cd83ff2128353c1975465c368ef83d7441568626b386557deba51315111",
+    "https://deno.land/x/deno_dom@v0.1.45/src/dom/elements/html-template-element.ts": "740b97a5378c9a14cccf3429299846eda240b613013e2d2d7f20b393897453c2",
+    "https://deno.land/x/deno_dom@v0.1.45/src/dom/html-collection.ts": "829a965f419f8286d5f43a12e27886d10836d519ca2d5e74cb3f2e1d35f35746",
+    "https://deno.land/x/deno_dom@v0.1.45/src/dom/node-list.ts": "9008303fe236e40e74f9f93e398bd173d2e9b09065932a0153dd0142c759397b",
+    "https://deno.land/x/deno_dom@v0.1.45/src/dom/node.ts": "3069e6fc93ac4111a136ed68199d76673339842b9751610ba06f111ba7dc10a7",
+    "https://deno.land/x/deno_dom@v0.1.45/src/dom/selectors/custom-api.ts": "852696bd58e534bc41bd3be9e2250b60b67cd95fd28ed16b1deff1d548531a71",
+    "https://deno.land/x/deno_dom@v0.1.45/src/dom/selectors/nwsapi-types.ts": "c43b36c36acc5d32caabaa54fda8c9d239b2b0fcbce9a28efb93c84aa1021698",
+    "https://deno.land/x/deno_dom@v0.1.45/src/dom/selectors/nwsapi.js": "985d7d8fc1eabbb88946b47a1c44c1b2d4aa79ff23c21424219f1528fa27a2ff",
+    "https://deno.land/x/deno_dom@v0.1.45/src/dom/selectors/selectors.ts": "83eab57be2290fb48e3130533448c93c6c61239f2a2f3b85f1917f80ca0fdc75",
+    "https://deno.land/x/deno_dom@v0.1.45/src/dom/selectors/sizzle-types.ts": "78149e2502409989ce861ed636b813b059e16bc267bb543e7c2b26ef43e4798b",
+    "https://deno.land/x/deno_dom@v0.1.45/src/dom/selectors/sizzle.js": "c3aed60c1045a106d8e546ac2f85cc82e65f62d9af2f8f515210b9212286682a",
+    "https://deno.land/x/deno_dom@v0.1.45/src/dom/utils-types.ts": "96db30e3e4a75b194201bb9fa30988215da7f91b380fca6a5143e51ece2a8436",
+    "https://deno.land/x/deno_dom@v0.1.45/src/dom/utils.ts": "4c6206516fb8f61f37a209c829e812c4f5a183e46d082934dd14c91bde939263",
+    "https://deno.land/x/deno_dom@v0.1.45/src/parser.ts": "e06b2300d693e6ae7564e53dfa5c9a9e97fdb8c044c39c52c8b93b5d60860be3",
+    "https://deno.land/x/deno_dom@v0.1.56/build/deno-wasm/deno-wasm-dynamic.js": "fd05e83a855aa68b09396dc47a7638ef526c39917971715ac37e0fc3227db886",
+    "https://deno.land/x/deno_dom@v0.1.56/build/deno-wasm/deno-wasm.js": "ccde5219e42040b8f7a8b653acc6c8cca197c29f98d6b75f74c48111e34bcbea",
+    "https://deno.land/x/deno_dom@v0.1.56/build/deno-wasm/deno-wasm_bg-wasm.js": "52c57905a74047d1574f0b96e301ef1d5974cd962705615555b5e46b5ac420e4",
+    "https://deno.land/x/deno_dom@v0.1.56/build/deno-wasm/deno-wasm_bg.wasm": "b5fbd7ede316f7c13e4a7b927a053a35b475a9acce7c7cae864e91d9b8dd24c7",
+    "https://deno.land/x/deno_dom@v0.1.56/build/deno-wasm/env.js": "17da784c11b192c591dbf7df21ec6f65f63f45ca9a713e4ca100f3c886b4023f",
+    "https://deno.land/x/deno_dom@v0.1.56/build/deno-wasm/wbg.js": "b5b6de12bc010fa23438c8a8276067b9044a405da516d0bbe4ae61b7c6d61a22",
+    "https://deno.land/x/deno_dom@v0.1.56/deno-dom-wasm.ts": "34f0654b452568fbd95b8d1b2a493de19710ac9ceeb6b82f541d09c29613572d",
+    "https://deno.land/x/deno_dom@v0.1.56/src/api.ts": "0ff5790f0a3eeecb4e00b7d8fbfa319b165962cf6d0182a65ba90f158d74f7d7",
+    "https://deno.land/x/deno_dom@v0.1.56/src/constructor-lock.ts": "0e7b297e8b9cf921a3b0d3a692ec5fb462c5afc47ec554292e20090b9e16b40a",
+    "https://deno.land/x/deno_dom@v0.1.56/src/deserialize.ts": "514953418b7ae558ed7361ad9be21013f46cba2f58bd7f4acc90cf1e89f9c8cf",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/document-fragment.ts": "0b915d094830d43b330dc2fb8012b990f2c815773c6cdcd4a9fdff99fe47412e",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/document.ts": "ad584ac4ce6dce03f0ff6ef4b7db86fd598f9c7824da1387f7f2acd7d6948e4a",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/dom-parser.ts": "ab5e8382700bc3936ac67e8d11b7bb9c6999a994ac8b070b7cae94e2d2ecee5a",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/element.ts": "9726ebf139b97ae96671d38da720988cfd6481ff9068ba13f3b0d00e72f0c8c0",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/elements/html-template-element.ts": "1707dfb4cbb145f3bcb94426d7cdedbaa336620d0afed30e99f50fe87ba24a98",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/html-collection.ts": "dcf328e883877f7748d3e20fb6319e739f297a6e24f4b00ec5b1a2f390cfa3c6",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/node-list.ts": "be9793475d82539da8b97a17b6b5538cc723538c10cc5820a23e5e4b2248845d",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/node.ts": "53ada9e4b2ae21f10f5941ff257ed4585920ae392020544648f349c05d15d30c",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/selectors/custom-api.ts": "852696bd58e534bc41bd3be9e2250b60b67cd95fd28ed16b1deff1d548531a71",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/selectors/nwsapi-types.ts": "c43b36c36acc5d32caabaa54fda8c9d239b2b0fcbce9a28efb93c84aa1021698",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/selectors/nwsapi.js": "985d7d8fc1eabbb88946b47a1c44c1b2d4aa79ff23c21424219f1528fa27a2ff",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/selectors/selectors.ts": "83eab57be2290fb48e3130533448c93c6c61239f2a2f3b85f1917f80ca0fdc75",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/selectors/sizzle-types.ts": "78149e2502409989ce861ed636b813b059e16bc267bb543e7c2b26ef43e4798b",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/selectors/sizzle.js": "c3aed60c1045a106d8e546ac2f85cc82e65f62d9af2f8f515210b9212286682a",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/string-cache.ts": "8e935804f7bac244cc70cec90a28c9f6d30fea14c61c2c4ea48fca274376d786",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/utils-types.ts": "96db30e3e4a75b194201bb9fa30988215da7f91b380fca6a5143e51ece2a8436",
+    "https://deno.land/x/deno_dom@v0.1.56/src/dom/utils.ts": "bc429635e9204051ba1ecc1b212031b5ee7c6bcd95120c91bef696804aa67e74",
+    "https://deno.land/x/deno_dom@v0.1.56/src/parser.ts": "e06b2300d693e6ae7564e53dfa5c9a9e97fdb8c044c39c52c8b93b5d60860be3",
+    "https://dev.jspm.io/jsdom": "777d1bc09183676ce6a71d70b84ec975aa9488cda87780c962a9e45b83d2add8",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/_/0545670c.js": "468e254a0e5f7801333f217fcee046141186bd0a960018c893d73910bd754b71",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/_/3fe460d2.js": "991599d7a4ccc93f3dc0808aa706e713fd80a80fc8d21ec1fd28a96832030572",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/_/4a7b19f3.js": "0987e28a89045f13547cdfd42adfb114158c9e444544cbfa0737679e3d3863ce",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/_/57403c48.js": "3fa9c20fb03311a58a652563a4c935f6e7666113d2f725a6458893bfbac75e5f",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/_/633ae550.js": "65a4b416c1a22251ee020c55496de44a08ae247d4108898dfc0f4753df829fc5",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/_/8dc3f476.js": "55ff556fbd358ec01e78b1bc31d4d22baf1479046e42ea17f712b58ea96ba535",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/_/8ddf35de.js": "c05f3a1431f18571f87b59b7d3cda65c8983712c9b424b5574623975dcc68863",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/_/a17f45f2.js": "a36e172b43861a826c2258b8735525a1b13eb59c198ee808b016586d02dab38f",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/_/a421dfba.js": "ec016925d8e0ec5e5b56c0847212c1113edce320f5f6920d241ee00ee115d172",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/_/c5b352d6.js": "991006a876c2c17414e1884022c7c96a5cbe9a4fc9ec1abd717ac3d0ee7d4c55",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/_/cb95b980.js": "e20e42c770070c4326cb18192218b59e90a5378cdc57897f0c5f3b99ae054f07",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/_/e0803811.js": "1f6fe590fd0eeb59d9911633c388a4d97bea171f10ad260bc63b6702eb6d2e25",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/assert": "d10535eedc33c732428f71cd82f4a0caf0e74fec90d6bd7c3535a8ea4389a5ce",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/buffer": "f6bd0a893f7d7d48422389dc81a2923809fbd24c2d6352c7f4bdd29dcad7154b",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/child_process": "ad4ac7e2c2ea53d0b61c9ecd5029c18670960dd66cea8f838ba4208969775975",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/crypto": "3b67684d38a8b2c8561a36153f2ea800eea4415fce88895e38a2742468d304f8",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/events": "e5cc37092fddd5ac75814ca2a779eda7977ef43b0b410d90c8f9323f89d80cb4",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/fs": "721ba251d28f561ab8b04b57938cba82b702b821bdf027b0f0c00bd7f94d3cdd",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/http": "3a6a6039e8b101294759b1e7c9acea0b75e2711e32b91246c3d1a2cf2d491755",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/https": "a1e659c95c3769dc3ab32b078c028adfab890545f1e4eb73f945b6119d648bcf",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/net": "2ea2d164b528306a24ac3c6cbbeb7aaf9a095aad07bee5edf2c1f1417d993c1f",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/os": "ec82f519bad244a8b3ddbc42e6902b172efd684d72a68c2d45bd7469a4b70f6a",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/path": "3eefa6fbe73189ade0710d6dc4c725be27f0496cb5371d59c0a16b84be17e0cb",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/process": "1d9259731556e49ecd4ce8180667577a1bdc68844dc89a5a1e71d34cad4a455d",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/punycode": "de15b3b865f8196f62e2100731590c1d499cfffedef3d682861aff306b1f69dc",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/stream": "bbc5a30284349f7be148a0a9e81fbdf30d52abaf9b155554abce757bdffac50a",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/string_decoder": "697fb7f5f779b23349f8dfae415efa3ef3a235ef89afeaa3d08455c29e149c2f",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/tls": "869ff4dacad8ffab03f25f28568a616c87cbf42a88313cb4b8b6a624d156011c",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/url": "3d7ca846b3826a38b6b6596e04446f053bcadb71b818a28333e620afd119fef7",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/util": "f22fa23c828774618e6f8705ce6705f5a4e1d939efc98af445805d6d9a9e4a44",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/vm": "2456760b30fbf9f65ad9674108fbfe3528bd9a714719a14e3b95c067a770e0a1",
+    "https://dev.jspm.io/npm:@jspm/core@2.0.1/nodelibs/zlib": "44666b54bb2e6e376a45cb458735a785321cd44e3f3b4b1c6e12b122db4d0e66",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/assert": "cf62e57177a93e448e5c0e9d9ba4c45a74181d76f7e2d8e183ee8ce19e35273d",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/buffer": "229bdbb9a5042d5977545e4ff66f49e866bf7103f4df4a7b60af203625ac60b0",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/child_process": "eca361b3d735f666bc43b6e119cc3331f402bc7b63a5221e6a45933ec69dba13",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/crypto": "a0e7177391a40782fb0388c9b6276d068fc707f49f72334a665dbffc639f74a6",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/events": "bfe1b4b57009633738066ed889019c197d2d1f4e3f867bcb69e9db9b48517c1f",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/fs": "9281dd30f0fbcfc282a5c235d54ed502166d109171380db7a609480e10e9627b",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/http": "00567cab39a03e98a0b8e8a691db2f9e8cc4158752fe16936a2ca3d1cf7d45eb",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/https": "ad57d7779dd0eedea2c8c10088467a096be0e6e4e36b944d205eabd6b35466c2",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/net": "b3765b7876f9adaecf5c9ac5c3b7343d4fc00ed72e69c83845f2152b59042a7b",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/os": "76283479c500c7a7a08db1f3153f9270a54a2ea3a9fd086c39a37df71c651a12",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/path": "5216638da3b96090d01ef829eeb4b271c3da699e8db06655ef6452315999bd76",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/process": "2b4c3a7c167d15d326b5e420b8a9f9c6ab7e1fedcfd1910b9b5a25ed5bb43579",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/punycode": "0ef16b3299b3928a3b26b7152c99a2bfa6a024189c9c62b769a81b7c931b25e0",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/stream": "6f2493f1eb38cf746a9583c8eb5b72d69dbdc9adb9cd34e7d013e6561e94d37e",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/string_decoder": "ba0424760f9acc4e672217a88a0e4dbb2bfccdf106dbc3d9104e13f20aa1a7f9",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/tls": "2e2c1e33dd08de25c0cbed7021208ebe21582de07fbf968ccd91e811f0887653",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/url": "4f9b3efc61540c0883c3a60693d3fdd83557bc1b0532ec313c0515174492d480",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/util": "3e367156f97c2b6d19b6658a074a2554010e5e15a1b59fa239c58bff2ffb266e",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/vm": "01cc38dd42802fe2bfc5eeebddf00536ae9d8fa76e8e0e1d810dd28ad1085517",
+    "https://dev.jspm.io/npm:@jspm/core@2/nodelibs/zlib": "f3a66416a6267347b80251a088e3c694510522b0000004750b6c26a0228d5604",
+    "https://dev.jspm.io/npm:agent-base@7!cjs": "2a4d4a41ca68feb112d2ec2ec3a6e6e3ac70eb2252481122ac0e372a69347e45",
+    "https://dev.jspm.io/npm:agent-base@7.1.0!cjs": "b6b6687d2c35079f0f5b50da00162aa86ae78fa5b6dfcc82124ea86673dafbc0",
+    "https://dev.jspm.io/npm:canvas@2!cjs": "fdb20265d96448c9caac2e1d0f33ef8231b3f3ae4782520c83cd1a81f6b91489",
+    "https://dev.jspm.io/npm:canvas@2.11.2!cjs": "4bd2cabbb26e017c8a4472070015fe7960fd62c6747a3a9fc59aad37d52f4b64",
+    "https://dev.jspm.io/npm:canvas@2.11.2/_/e5a8d796.js": "f98cdf0c06da83ea5a378d1cb51a19185ff7edf28dc10ffabfb44baa37d59c38",
+    "https://dev.jspm.io/npm:cssstyle@3!cjs": "fc4dcb24b3799d41174992b0abb5196e96ddbe835c83e41917411a3868dd6526",
+    "https://dev.jspm.io/npm:cssstyle@3.0.0!cjs": "1fb042d2d8b93d53275052845ac51d4784ada93a3a1aeaa88679e0e7202c49f9",
+    "https://dev.jspm.io/npm:cssstyle@3.0.0/lib/allProperties!cjs": "edf11cce5c0d0e2ca5124c29943493a073e9d8d942daab7c27f8d17aaa5009a0",
+    "https://dev.jspm.io/npm:cssstyle@3.0.0/lib/parsers!cjs": "4d26f609bc096d5bf51425e3e05b4282431ea76b77c46c41491847e06aaef1f3",
+    "https://dev.jspm.io/npm:data-urls@5!cjs": "6f4f30fb9efe78aabc7acf03455bb1d3036449911a82ded4c784b23add6a409b",
+    "https://dev.jspm.io/npm:data-urls@5.0.0!cjs": "8e58516ddf851ebaff03543100ae1678ab2a1edac8c8e41cf9782973e8846c67",
+    "https://dev.jspm.io/npm:debug@4!cjs": "10dd5ba3edd978795d30534e1a9e6210e241e1f860e301908f0475d3491a2e7a",
+    "https://dev.jspm.io/npm:debug@4.3.4/_/0ce6db63.js": "4622778dd4621cdc9fc13020de03d637ca0342c7aa4b04187e22bf991e9b7143",
+    "https://dev.jspm.io/npm:decimal.js@10!cjs": "41bf2ca78769b97bb0f50d17af0be3fe231b6eff77d2c1219db519066c6cea24",
+    "https://dev.jspm.io/npm:decimal.js@10.4.3!cjs": "a35128e3e417ac762fae4abfa8d3d80d3b62de75d4968c46ad2953d1b5c97d88",
+    "https://dev.jspm.io/npm:entities@4.5.0/lib/decode.js!cjs": "cfdce80e216524a5f8782c6caf7166fd78e6ad14ff37b8aae677eed0633b8b3e",
+    "https://dev.jspm.io/npm:entities@4.5.0/lib/escape.js!cjs": "f5212517ad072c710ae26e45aaf9076cfb35cd7c98eb45b78cffe53dc893b670",
+    "https://dev.jspm.io/npm:entities@4/lib/decode.js!cjs": "49974acb92dbf974606231151c72afa0d904594888fc6c2377f847670f4c941f",
+    "https://dev.jspm.io/npm:entities@4/lib/escape.js!cjs": "36a896822ff6adf08ac18b5b4182e9d345de1968ac3baa00d7448b36d5b93f35",
+    "https://dev.jspm.io/npm:form-data@4!cjs": "a2c8bc49910dc70cc1f8b82d8135ff6d1e3f951c8edcbdb4aa52a96c97620b0d",
+    "https://dev.jspm.io/npm:form-data@4.0.0!cjs": "b66f9ad8ffa656f878ec1ad705f54dfce6c436f507b7e2e035ccf767c3d5ed35",
+    "https://dev.jspm.io/npm:html-encoding-sniffer@4!cjs": "21d20cc5a0e610da39c4db72352a819adcbc385c31a8212b9ec09663bc1ce30f",
+    "https://dev.jspm.io/npm:html-encoding-sniffer@4.0.0!cjs": "506bf6bcc63368ba8f32ecc51e0fc60485ef66842f806473b587008a3fe1a723",
+    "https://dev.jspm.io/npm:http-proxy-agent@7!cjs": "ab923c58a1ca163bd0089e210309f712969556acd62dd44979e5b2e871109e53",
+    "https://dev.jspm.io/npm:http-proxy-agent@7.0.0!cjs": "f75b2e6f22a2e010e1bae9359a343e12c3043ac61bf7af5b34bc98ffa0a74434",
+    "https://dev.jspm.io/npm:https-proxy-agent@7!cjs": "2b7e840d2a08b5bbc97c1b651ffd04731616e17cf9bb7e124e1a4d3a7f9b8006",
+    "https://dev.jspm.io/npm:https-proxy-agent@7.0.2!cjs": "0a2308cd5db59f8a651f4709a69181116ccb74abf7d6133972a059e5231d630c",
+    "https://dev.jspm.io/npm:iconv-lite@0.6.3!cjs": "9bea8bf2754c0aa38e9c801525d18062abf5bb5275fae8da4b7272aa13366c16",
+    "https://dev.jspm.io/npm:iconv-lite@0.6.3/encodings!cjs": "b07bdf02ef6c9e0eed9824d4d1ec9b646b7450f1b9e1fa7156bdebdd18bb37f4",
+    "https://dev.jspm.io/npm:iconv-lite@0.6.3/encodings/dbcs-codec!cjs": "87d41ee45c9afc57e2df3264993050fe6cd63b43a8ee64b2f10d4450e5479947",
+    "https://dev.jspm.io/npm:iconv-lite@0.6.3/encodings/dbcs-data!cjs": "bbdb94bd591a9216e3286a8fe31212c74a81497a6e6966952f8f13d22109c5f1",
+    "https://dev.jspm.io/npm:iconv-lite@0.6.3/encodings/internal!cjs": "10e5ed2ef10008537c305dfc589bb6b818bc9d775eefccd8374952c921f72032",
+    "https://dev.jspm.io/npm:iconv-lite@0.6.3/encodings/sbcs-codec!cjs": "ea41811db9ab67a2ff88f5f227c992c2115fcad8c7e723d73c799e9a119d92e6",
+    "https://dev.jspm.io/npm:iconv-lite@0.6.3/encodings/sbcs-data!cjs": "2e2c423a1035c40b10c7d900f73b673ef35c810d72a83a1bb7171ad107d1a660",
+    "https://dev.jspm.io/npm:iconv-lite@0.6.3/encodings/sbcs-data-generated!cjs": "f55cd32bc23c78fee9b8e8e7e28a14468f88b2b97efe3d69c9ed32d9713e2cbb",
+    "https://dev.jspm.io/npm:iconv-lite@0.6.3/encodings/utf16!cjs": "c2df8f4da6638143dc0b93a4fecdb51d2613107ba9452ff4d6d23f61698ce60a",
+    "https://dev.jspm.io/npm:iconv-lite@0.6.3/encodings/utf7!cjs": "956c9772c26fcf126f70d9149fdcc43486fa165fb9ea74f631546a732f8b16ed",
+    "https://dev.jspm.io/npm:iconv-lite@0.6.3/lib/bom-handling!cjs": "b17127d6f2330b300482e4b34d0b0f73a1aef7e98554e7c682ae141e8e0ab804",
+    "https://dev.jspm.io/npm:iconv-lite@0.6.3/lib/streams!cjs": "d08130b96d80e9ff8d083ab4f2ea936f4a38b02026f2753e0b7aaa95d2158329",
+    "https://dev.jspm.io/npm:is-potential-custom-element-name@1!cjs": "345ef3f88fee8dba89716b5063c917a07cddeb692939e48275cb5c4522c7f083",
+    "https://dev.jspm.io/npm:is-potential-custom-element-name@1.0.1!cjs": "0f79275dbd241c9f13d1162ff0b727ab40e027082477377afba43abf463745fd",
+    "https://dev.jspm.io/npm:jsdom@23.0.1!cjs": "a8a619f14092c91374e780ee90da9ee7421ca5228af86009b1807ab37f700f91",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/0dUh60bZ.js": "3a0ae8bc3fb7a1ceb99554d8f01a989d776e3ee3a4eaaa8eaacdb3ee716150e7",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/0h9HcM7v.js": "68eb09ad5fb17d7b67f2f6e7d20b282696bce1d85017c17fafc4433059679cd1",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/4RgE5ciM.js": "a687590a677e30848eb7fb47b28b7a2ab237fb064367147b98d8691cf50fca90",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/4asEPlu8.js": "6fd1fd6b71fceda60aa2f5718911e9d63e27797385eb4cdb8f0a9222a7d61c6b",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/7MBfA6_C.js": "6a3ef0c59c878bf3dc2497073b17f3ad699a72113e40fe30e37574d37f4c79b7",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/7gVL987s.js": "269fe83ee2cd8bbe7745459db5aff2af13645547e330127957e83972b76dd30e",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/7mVB1peT.js": "51411661ec3179e49c92b0b3fdd95fd20aefd730e725f93c709976bbf965ee2c",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/8PwkNK27.js": "25e30b7dce88f0976c387b4be69a90fa33b28cbfd6471a322784c921c0297859",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/BFH9sMG2.js": "192f6afc83319d196607cdfedc89fe6744bb46762f176aba0264d248d39786db",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/BoXzJlzx.js": "e6c3f574ce78c426c46f0830e7eab6fb746d7b665acf23ecd1afecd0b7993f99",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/GmMsWC4D.js": "8a82086dd79efab1d37feb14a33c6355253fa798a028b95c06c612a0f3d08b4d",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/IIt7W8ny.js": "e7b1db7d13dee19283d2271943cebaa70bcea705c41b143cc4aea33a7fd260da",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/LicdfhKi.js": "1ee3a1a583ed5dffbadf99c61d5027cc215a178bcba2b3a92181d6fc25299f4a",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/MwVTujpJ.js": "55796aabd53a0f226ba0e3ea30f767507a6974ca220925c41531383e5a8cd76d",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/NjqHduQZ.js": "3940c4056a737447cf65c67effceaff449a4cc8e6b1b77112fd89de29350c6a3",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/NmxCiiFx.js": "25a938d859fc3f924f100472e6c6de3b87832f38e70c230515c91f601d967e1b",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/Q_dhwUd4.js": "016c9610a7f247a0afbf6e8af8833b19ca8103171fd4893c52eeded5b7e3fd17",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/Ule6VvTQ.js": "b182bf81695a213270aff50c0c61cf21363ae5cb9695bc55149dc0fca55876ad",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/_vvDIsKg.js": "5e66b8d43e98b9c7dd5b05174b1b8293fe8013c45692fe8f9c2ab4a35009cca2",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/aQ3N9j3p.js": "d4d6bcd2f0e23f1ea761ac21ea93ebafb67b9d9e19b95a5adeef6cd33b300be5",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/b064o_U-.js": "5c21f273183d90d748c2574d7cbe74e9c017b96596bb928bff6c058235effb04",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/c6_Grdmz.js": "517ed6aabf261e33a8f634d2cfceded6246ff8e745ff8ec9d6c91a2d0f3a6418",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/dMaZdZTS.js": "43e8004023f1860f8480342f5dd95a54c928cb4a99f6567aa79b70e29c3cf92e",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/fOQDvxbp.js": "0fe8bdd10b58196e0af0e7c35cd91b5a8a0025e9aace0d9f24973084c1084eb4",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/hLvNmEZb.js": "d8139a75eabc1488671b74143430e8d538b88d9b2da178916f8e5704d943cc07",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/higqvCYZ.js": "c645ab643a24c9fb440797a362b57f6f3efd8e40d6691fd5b004b329bfe9ea7e",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/ioEMwOht.js": "7c8b704582549cd0e5cf32209ee3a8d11740e564ee9d1ad22fb9e6f8db06ab32",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/j9vMPv0G.js": "50aa5e35f1a46081df0da62ff4f1b948f261192a78393d819453823ef9ed690e",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/mTq8MLlq.js": "e2eaa646bcdbfb019ae59d1bcc6110e37b6bf4ddcc1017907751331bad015352",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/qOXhs-FX.js": "4ad8ea10b138bd7ff167754d77b2e3fce900a1279be5115ab7036621a63d9c7d",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/wFu4pOF1.js": "7bf9b3f09f30aed126069ad181f78cd060f839b879d35b65fd62e15f4a43ce97",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/wyDsE3Ym.js": "5adcdb4a78db7815525a9d3098d2335e3ea25adbd4c6093ac2bcb2e1343c7517",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/xH0konPi.js": "046a6c8804506210f00a2004f2d7860f0b25026ff2505ededb49589935e1ff9d",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/yMvpPeMh.js": "e823bf40b896b529c881a0cc7e7101354917bea3754f857b9497a29896c024e8",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/_/yyKAvuvg.js": "5e90c2f797ebbc6bf9369d09dd9772220c6811bd7194ca725525a106cd9a754a",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/lib/jsdom/browser/js-globals.json!cjs": "d19de698f14518163dc1d60fd38c7a4500a014aa4aea1ee1039375ed4fd209ff",
+    "https://dev.jspm.io/npm:jsdom@23.0.1/package.json!cjs": "d0c48c1b848be81fd6ed254cd9ffcc58dc71c718117dd73aed2efd2985b422f6",
+    "https://dev.jspm.io/npm:ms@2.1.2!cjs": "85bdadeb4f78a97ff8fb1a86c20f2b23a9b62613c67b52183b546be04e5f7836",
+    "https://dev.jspm.io/npm:nwsapi@2!cjs": "4a58ac5d87f848dbd321c9f335c1f29cf3425b56ab06ccc7894c6adb1de6bfb1",
+    "https://dev.jspm.io/npm:nwsapi@2.2.7!cjs": "f1ce2a536e96e55a80b2ff8e4f59490740d4aa13255ba79d73268112e0cff479",
+    "https://dev.jspm.io/npm:parse5@7!cjs": "cafee6479c9e8f0cdfe2a22cfa8352cb041830caeb9107c3e885c5cb826c6525",
+    "https://dev.jspm.io/npm:parse5@7.1.2!cjs": "56bdea699fc2305f76ece917beb87a3c0a3be093c1127345fdc759e5963219cf",
+    "https://dev.jspm.io/npm:psl@1!cjs": "72e36e8975efd9e0a9cbc9fba5d109432c16d7f7628553a5380b1aa03315bc29",
+    "https://dev.jspm.io/npm:psl@1.9.0!cjs": "0cb017e14042df28b3db16100250c72883e3b40222bfc3fa5b69e54b3bf96045",
+    "https://dev.jspm.io/npm:punycode@2!cjs": "874f8a621401c22b6812879cbf9da55184bab0f45e54a06aa864bc47716fa5f9",
+    "https://dev.jspm.io/npm:punycode@2.3.1": "90a0ffead497858d5c6de0e7b8b54f8c12b9e54bd44f5643ef57bec31117e706",
+    "https://dev.jspm.io/npm:querystringify@2!cjs": "c3d1d033ac28f19b816ddf9f7b60baca054653138d02f85a5d41865aa7e3320b",
+    "https://dev.jspm.io/npm:querystringify@2.2.0!cjs": "7f37f5982a6496a7dbd5d7dfea94be8afa9f22cd707df80b65b3117454bbf265",
+    "https://dev.jspm.io/npm:requires-port@1!cjs": "4888d6c9e0098292bdd417feca8a7be1fea3a742505101719bbffdd832038c74",
+    "https://dev.jspm.io/npm:requires-port@1.0.0!cjs": "6619c2b54ea53f0f5477bf182ce08572869b12ba937c281d860b3badf74bb66a",
+    "https://dev.jspm.io/npm:rrweb-cssom@0.6!cjs": "1c988fe158489970bca309b45a77c6ad71b98adc0359050f2810c54ffcb747a8",
+    "https://dev.jspm.io/npm:rrweb-cssom@0.6.0!cjs": "2cf4d93495b536f27957d177ddafb8cadaa0f3a6f20f4b59d23f9a76e08b66b5",
+    "https://dev.jspm.io/npm:safer-buffer@2!cjs": "94c51de14e4b39f5d17568dfba807ae1a1f50686c7bc0a03f96ab97e24061c52",
+    "https://dev.jspm.io/npm:safer-buffer@2.1.2!cjs": "47d9ea315ad8a7e5108e2163804d983f9390475dda59960ca52d5b0265ba63ad",
+    "https://dev.jspm.io/npm:saxes@6!cjs": "6e2f566e24e4f1c3baf1d71b2cc985e352c6e6b5ef1adf114f237fa241bd9e6a",
+    "https://dev.jspm.io/npm:saxes@6.0.0!cjs": "ebd5abb283d348a7c2b588c1a1596f5af12b6fd5cdc2d8bdc1c815404be89921",
+    "https://dev.jspm.io/npm:symbol-tree@3!cjs": "924eff4c9c929e1197d8b984241f0e0e695ae1575dc8f623b9baf97760c7bb86",
+    "https://dev.jspm.io/npm:symbol-tree@3.2.4!cjs": "4d49326d14824ed496fc592093e0c3af61d1c79a762901b2e39091f706abe565",
+    "https://dev.jspm.io/npm:tough-cookie@4!cjs": "81243fa6ef80f7960f66acab345925c7848c1d17ef7a053cb4d1c5fc23c0703c",
+    "https://dev.jspm.io/npm:tough-cookie@4.1.3!cjs": "f1c68a2af7afc4c5fd915fdf507ac8596ed358468bff7bf54662ab7be3d19a80",
+    "https://dev.jspm.io/npm:tough-cookie@4.1.3/_/e3ae42ba.js": "126696528e54749dd5b384e82b3af165c6bba718da9c65c3cf82c0d0af7398c9",
+    "https://dev.jspm.io/npm:tr46@5!cjs": "ae513a52beec5da15702c7d2d34d2e8045a33d1e03b3ccd687f463610890ce6f",
+    "https://dev.jspm.io/npm:tr46@5.0.0!cjs": "d223d41c8dd0d7d9ae415b4418f82f6f986cb0cdf4e32faeb3aa567d041c2555",
+    "https://dev.jspm.io/npm:universalify@0.2!cjs": "f0dc6cab5699d2937661cc5da04824d909e8b5688aa6aafb7c80ba6dec7d1103",
+    "https://dev.jspm.io/npm:universalify@0.2.0!cjs": "d2d070cdf42e094ce046f1d151ed47d028f2e75699821795b1d0ab749a3cd5f4",
+    "https://dev.jspm.io/npm:url-parse@1!cjs": "ed9fc0572751ff6e78aecafc721532fc9381bf09fe43bbb14633f26bedab4d10",
+    "https://dev.jspm.io/npm:url-parse@1.5.10!cjs": "615c89b9d27d5e8aa22ba75ef323eecdbfd0f0c4478f08ea76f12d8ce3fcd59e",
+    "https://dev.jspm.io/npm:w3c-xmlserializer@5!cjs": "ced5510c79391bfaa46a84381b8627972ffc6f7f2c050926e04ca9cc1331094b",
+    "https://dev.jspm.io/npm:w3c-xmlserializer@5.0.0!cjs": "a802e151f7342088eb1238deed262347d1790833bd8dc91d81ae944789c04809",
+    "https://dev.jspm.io/npm:webidl-conversions@7!cjs": "3d9a4e32fb380085a40404c43fed6d3509fff87ce7baab96e5c78a94c237d51d",
+    "https://dev.jspm.io/npm:webidl-conversions@7.0.0!cjs": "5675cf81633e0caaebbc2c487516f7af1bc96706041fbdbb4673e5c513e5b2ab",
+    "https://dev.jspm.io/npm:whatwg-encoding@3!cjs": "bf2e7548765b17217a8e4b6431eee899b8a49357c6f9a1af8e6f154d1a250176",
+    "https://dev.jspm.io/npm:whatwg-encoding@3.1.1!cjs": "e50216919d621892aac87396f0d3f5990a23f106ec93681fd0d5aef220a7e2a0",
+    "https://dev.jspm.io/npm:whatwg-mimetype@4!cjs": "e2877d00f3dc02222c9ebb771da1de55488a6a62aabd462b3d978b622659e9f1",
+    "https://dev.jspm.io/npm:whatwg-mimetype@4.0.0!cjs": "7dd0227162b6b86803b9ec79c340646e6e56a61013d65b2e5c503ff9f34a79c1",
+    "https://dev.jspm.io/npm:whatwg-mimetype@4.0.0/_/OuDRKknS.js": "1380cb157e1c9a697a18928a64e2b4dd31251fb947f545debb2f9e48e0855168",
+    "https://dev.jspm.io/npm:whatwg-mimetype@4.0.0/lib/parser!cjs": "f19bed79f024d43377cefdefab433e84ecd2c5c3b5e83a8cab3f80d6e9fadc31",
+    "https://dev.jspm.io/npm:whatwg-mimetype@4.0.0/lib/serializer!cjs": "d6ac2a0a28704f5b220576056d6012b20e3c86c3940fc7c65cae7c898d951c0f",
+    "https://dev.jspm.io/npm:whatwg-url@14!cjs": "18825d8c4471aa8875571660d747efe85909c13b1cb1cd78063728cd1afe7526",
+    "https://dev.jspm.io/npm:whatwg-url@14.0.0!cjs": "572b7e6c9fbb3e0ab671f3875ddddbcfacc8c58a7fe32b6443f64cd08b6451e1",
+    "https://dev.jspm.io/npm:whatwg-url@14.0.0/_/9W5stBxj.js": "59f40845c8c5f3b7010fb8845a5b9cf9c5ac374513857570fe6b4364f9d5fc8c",
+    "https://dev.jspm.io/npm:whatwg-url@14.0.0/_/K1bz9zAB.js": "4daca599fbb23552145081a6e21127f283e871d12414a02ed56458b102f8286e",
+    "https://dev.jspm.io/npm:whatwg-url@14.0.0/lib/URL!cjs": "d357294792115cb1bbf695a4d6b2e77334e1816e8a2214f9b617ecc6bada9894",
+    "https://dev.jspm.io/npm:whatwg-url@14.0.0/lib/URL-impl!cjs": "fad457cf99b89e2f98117face89db4a5d6241e3a4bb1757c2b644b24b4290d61",
+    "https://dev.jspm.io/npm:whatwg-url@14.0.0/lib/URLSearchParams-impl!cjs": "0224718da8e4b09e9554a84d7f0540e58fc512e16ab00aa0b7314af66ce69d8e",
+    "https://dev.jspm.io/npm:whatwg-url@14.0.0/lib/infra!cjs": "8d276c45e21e1bc1b2760df784f5ba9cefd6c8344e7ff16285480024b005c236",
+    "https://dev.jspm.io/npm:whatwg-url@14.0.0/lib/url-state-machine!cjs": "f8496ba053d68015b2085692a2d3a43f31275cbac3c2b01fb7794710dc1da621",
+    "https://dev.jspm.io/npm:whatwg-url@14.0.0/lib/urlencoded!cjs": "1d6529ebdd70faee9b644269fcce896566b497479757cabdef6b8f198f285d4a",
+    "https://dev.jspm.io/npm:whatwg-url@14.0.0/webidl2js-wrapper!cjs": "38cd416757b27f9c2eaaefdaae38bafeda40635a50c1a0968ed3b0e21cafc246",
+    "https://dev.jspm.io/npm:whatwg-url@14/webidl2js-wrapper!cjs": "01ef047ae4930e8fae03fc58073932fe4e7ea3adb3d123c5f8e2daf35f40be79",
+    "https://dev.jspm.io/npm:ws@8!cjs": "b74a2b83cf240df0b78da822b6945c82e119bc00ff56e9215ae14c19142ef0a6",
+    "https://dev.jspm.io/npm:ws@8.15.0!cjs": "1b574c40d200b5bb276c5c2cfbb4289b3202777613ffee3e8355398f3f8b5af1",
+    "https://dev.jspm.io/npm:xml-name-validator@5!cjs": "d953235e50b4dd1ff5720cf3897118be53795c63597cfe092a25c07bb3587634",
+    "https://dev.jspm.io/npm:xml-name-validator@5.0.0!cjs": "c2822e6b5a14136b8ffe63a4ee648e000839fdca545b792b49c8746d47584f37",
+    "https://dev.jspm.io/npm:xmlchars@2.2.0/xml/1.0/ed5!cjs": "2939e1d0b2b861b01043c9f2ca2dcc9a25642a35253857f992753ffea72fb1cc",
+    "https://dev.jspm.io/npm:xmlchars@2.2.0/xml/1.1/ed2!cjs": "9781282c10f12f5e268c94d978353e7742b1de38cda6349599999995d582321f",
+    "https://dev.jspm.io/npm:xmlchars@2.2.0/xmlns/1.0/ed3!cjs": "57d94eaf1d473802daa41c7eceb115da506cf4dd36e49305e86c7d7c6d6ab5fa",
+    "https://dev.jspm.io/npm:xmlchars@2/xml/1.0/ed5!cjs": "3e9d045119540d5dfbf68f15a56708eef08be6b14eb61106e6c9f124a185ac41",
+    "https://dev.jspm.io/npm:xmlchars@2/xml/1.1/ed2!cjs": "c25e5497b22b52a2b758aa8278619a9b45e85b683cf1db16e05313ed7996742c",
+    "https://dev.jspm.io/npm:xmlchars@2/xmlns/1.0/ed3!cjs": "147804f6532d8a3a314c661775973620158bddc1c92fd99374760942a196c21c",
+    "https://esm.sh/@mozilla/readability@0.4.4": "2f8567fd10326e526686db9d01962d3dd25d576b10dd3d1372ec3e260e1c84ce",
+    "https://esm.sh/@mozilla/readability@0.4.4/denonext/readability.mjs": "ec916501de0d3871402ca6ed5cd823e51f9bf12cebf423f889a219a7bc30c4af",
+    "https://esm.sh/@mozilla/readability@0.4.4/index": "1cbcd075af87aadc22f1e23a222170fbd96496110d871c5b97220ebd0758cf68"
+  },
+  "workspace": {
+    "dependencies": [
+      "jsr:@b-fuze/deno-dom@~0.1.56",
+      "jsr:@deno/dnt@~0.42.3",
+      "jsr:@std/html@^1.0.3",
+      "jsr:@std/http@^1.0.8",
+      "npm:@modelcontextprotocol/sdk@latest",
+      "npm:@mozilla/readability@0.4.4",
+      "npm:axios@^1.12.2",
+      "npm:html-to-md@~0.8.8",
+      "npm:jsdom@27"
+    ],
+    "packageJson": {
+      "dependencies": [
+        "npm:@types/jsdom@27"
+      ]
+    }
+  }
+}
