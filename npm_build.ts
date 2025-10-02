@@ -4,7 +4,11 @@ import denoJson from "./deno.json" with { type: "json" };
 await emptyDir("./npm");
 
 await build({
-  entryPoints: ["./src/index.ts"],
+  entryPoints: [{
+    kind: 'bin',
+    name: 'godot-docs-mcp',
+    path: './src/index.ts',
+  }],
   outDir: "./npm",
   shims: { deno: true },
   typeCheck: false,
@@ -13,5 +17,8 @@ await build({
     name: denoJson.name,
     version: denoJson.version,
     license: "MIT",
+    bin: {
+      "godot-docs-mcp": "./src/index.ts",
+    },
   },
 });
