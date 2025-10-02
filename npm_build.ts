@@ -8,6 +8,7 @@ await build({
   outDir: "./npm",
   shims: { deno: true },
   typeCheck: false,
+  test: false,
   package: {
     name: denoJson.name,
     version: denoJson.version,
